@@ -10,7 +10,7 @@
 dotnet new console -n HandlerR.ValidationExample -f net10.0
 cd HandlerR.ValidationExample
 dotnet add package HandlerR.FluentValidation --version 1.0.0
-dotnet add package Microsoft.Extensions.DependencyInjection --version 10.0.15
+dotnet add package Microsoft.Extensions.DependencyInjection --version 10.0.16
 ```
 
 安装适配包时会一并还原 `HandlerR` 和 `FluentValidation`。

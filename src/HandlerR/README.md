@@ -13,7 +13,7 @@
 dotnet new console -n HandlerR.Quickstart -f net10.0
 cd HandlerR.Quickstart
 dotnet add package HandlerR --version 1.0.0
-dotnet add package Microsoft.Extensions.DependencyInjection --version 10.0.15
+dotnet add package Microsoft.Extensions.DependencyInjection --version 10.0.16
 ```
 
 将以下内容保存为 `Program.cs`。

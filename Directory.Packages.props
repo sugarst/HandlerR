@@ -2,16 +2,16 @@
 
   <!--
     集中包版本管理（CPM）。禁止在任何 .csproj 中书写版本号，禁止浮动版本。
-    版本核实日期：2026-11-22。
+    版本核实日期：2026-12-10。
   -->
   <ItemGroup Label="运行时依赖（仅 DI 适配层需要，产品内核零依赖）">
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup Label="测试与开发工具">
     <PackageVersion Include="TUnit" Version="1.87.12" />
     <PackageVersion Include="TUnit.Mocks" Version="1.87.12" />
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.16" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.0.0" />
     <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
     <!--
