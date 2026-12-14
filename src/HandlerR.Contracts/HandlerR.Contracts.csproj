@@ -4,6 +4,8 @@
     <HandlerRAotCompatible>true</HandlerRAotCompatible>
     <IsPackable>true</IsPackable>
     <PackageId>HandlerR.Contracts</PackageId>
+    <!-- 契约包独立版本化。 -->
+    <Version>1.0.0</Version>
     <Description>Contracts package for requests, responses, and notifications.</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageTags>contracts;cqrs;messaging;requests;notifications</PackageTags>

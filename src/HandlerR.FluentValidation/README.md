@@ -9,7 +9,7 @@
 ```bash
 dotnet new console -n HandlerR.ValidationExample -f net10.0
 cd HandlerR.ValidationExample
-dotnet add package HandlerR.FluentValidation --version 1.0.0
+dotnet add package HandlerR.FluentValidation --version 1.0.1
 dotnet add package Microsoft.Extensions.DependencyInjection --version 10.0.16
 ```
 

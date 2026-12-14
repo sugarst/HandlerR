@@ -2,6 +2,16 @@
 
 本文件格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本遵循 SemVer。
 
+## [1.0.1] - 2026-12-14
+
+`HandlerR` 和 `HandlerR.FluentValidation` 发布 1.0.1，继续使用独立发布的 `HandlerR.Contracts` 1.0.0。
+
+### 调整
+
+- 将 .NET SDK 基线升级到 10.0.405。AOT 和裁剪工具链使用 SDK 默认版本。
+- 将 `Microsoft.Extensions.DependencyInjection` 和 `Microsoft.Extensions.DependencyInjection.Abstractions` 升级到 10.0.16。
+- 简化内部项目引用，通过 .NET SDK 的传递依赖解析内部程序集。
+
 ## [1.0.0] - 2026-11-22
 
 首个工程化落地版本。功能基准 MediatR 15.0.0 + MediatR.Contracts 2.0.1（仅功能与语义对标，无代码派生）。

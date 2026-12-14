@@ -34,7 +34,7 @@
     <RepositoryType>git</RepositoryType>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <PackageTags>mediator;cqrs;dispatcher;pipeline;source-generator;aot</PackageTags>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
   </PropertyGroup>
 
   <!-- 可打包项目默认不打包，由具体项目显式开启（IsPackable） -->
